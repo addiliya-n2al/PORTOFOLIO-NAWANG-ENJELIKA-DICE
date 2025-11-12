@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Kelompok 4</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <nav class="flex items-center justify-between bg-white shadow p-4">
+    <div class="flex items-center">
+      <img src="c:\Users\asus\Downloads\WhatsApp_Image_2025-11-12_at_15.30.05-removebg-preview.png" alt="Logo" class="w-10 h-10 mr-2" />
+      <h1 class="font-bold text-xl">Kelompok 4</h1>
+    </div>
+    <button id="menu-btn" class="block md:hidden">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16m0 6H4" />
+      </svg>
+    </button>
+    <ul id="menu" class="hidden md:flex gap-6 font-medium">
+      <li><a href="#hero" class="hover:text-blue-500">Home</a></li>
+      <li><a href="#anggota" class="hover:text-blue-500">Anggota</a></li>
+      <li><a href="#contact" class="hover:text-blue-500">Kontak</a></li>
+    </ul>
+  </nav>
+  <section id="hero" class="text-center py-20 bg-gradient-to-r from-blue-200 to-purple-200">
+    <h2 class="text-4xl font-bold">Kelompok 4</h2>
+    <p class="text-lg mt-4">Portofolio bersama Nawang, Dice, dan Enjelika</p>
+  </section>
+  <section id="anggota" class="max-w-6xl mx-auto py-16 px-4">
+    <h3 class="text-2xl font-bold text-center mb-8">Anggota Kelompok</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <a href="nawang.html" class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition">
+        <img src="c:\Users\asus\Downloads\WhatsApp Image 2025-11-12 at 15.11.04.jpeg" alt="Nawang" class="rounded-full w-32 h-32 mx-auto mb-4 object-cover">
+        <h4 class="text-xl font-bold text-center">Nawang</h4>
+        <p class="text-center text-gray-600">Desain Grafis & UI/UX</p>
+      </a>
+      <a href="dice.html" class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition">
+        <img src="c:\Users\asus\Downloads\WhatsApp Image 2025-11-12 at 15.11.44.jpeg" alt="Dice" class="rounded-full w-32 h-32 mx-auto mb-4 object-cover">
+        <h4 class="text-xl font-bold text-center">Dice</h4>
+        <p class="text-center text-gray-600">Web Developer</p>
+      </a>
+      <a href="enjelika.html" class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition">
+        <img src="c:\Users\asus\Downloads\WhatsApp Image 2025-11-12 at 15.11.59.jpeg" alt="Enjelika" class="rounded-full w-32 h-32 mx-auto mb-4 object-cover">
+        <h4 class="text-xl font-bold text-center">Enjelika</h4>
+        <p class="text-center text-gray-600">Fotografi & Editing</p>
+      </a>
+    </div>
+  </section>
+  <section id="contact" class="bg-gray-200 py-12 text-center">
+    <h3 class="text-2xl font-bold mb-4">Hubungi Kami</h3>
+    <p>Email: <a href="mailto:kelompokkreatif@example.com" class="text-blue-600">kelompok4@example.com</a></p>
+  </section>
+  <footer class="bg-gray-900 text-white py-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <p>© 2025 Kelompok 4</p>
+    </div>
+  </footer>
+</body>
+</html>
